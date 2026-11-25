@@ -247,12 +247,12 @@
     },
     {
       "id": "pub-c11-pronominal-verbs-card-u5-2",
-      "title": "命令式中的自反代词（识别）",
-      "body": "<p>代词式动词的肯定命令式：自反代词移到动词后，用连字符连接；第二人称单数 te 变为 toi，其余 me/nous/vous 不变。否定命令式：自反代词回到动词前，恢复 me/te。</p><p>肯定：</p><ul><li>Lève-toi !（起床！）</li><li>Asseyons-nous !（我们坐下吧！）</li><li>Dépêchez-vous !（你们快点！）</li></ul><p>否定：</p><ul><li>Ne te lève pas !（别起床！）</li><li>Ne nous asseyons pas ici.（我们别坐这里。）</li><li>Ne vous dépêchez pas.（你们别急。）</li></ul><p>识别要点：</p><ul><li>肯定命令式才有代词后置和 te → toi。</li><li>否定命令式仍前置，用 te，不用 toi。</li><li>代词与动词之间用连字符，不写成 « lève toi »。</li></ul><p>注意：普通宾语代词命令式见第 10 章。</p>",
+      "title": "命令式中的自反代词",
+      "body": "<p>代词式动词的肯定命令式：自反代词移到动词后，用连字符连接；第二人称单数 te 变为 toi，其余 me/nous/vous 不变。否定命令式：自反代词回到动词前，恢复 me/te。</p><p>肯定：</p><ul><li>Lève-toi !（起床！）</li><li>Asseyons-nous !（我们坐下吧！）</li><li>Dépêchez-vous !（你们快点！）</li></ul><p>否定：</p><ul><li>Ne te lève pas !（别起床！）</li><li>Ne nous asseyons pas ici.（我们别坐这里。）</li><li>Ne vous dépêchez pas.（你们别急。）</li></ul><p>要点：</p><ul><li>肯定命令式才有代词后置和 te → toi。</li><li>否定命令式仍前置，用 te，不用 toi。</li><li>代词与动词之间用连字符，不写成 « lève toi »。</li></ul><p>注意：普通宾语代词命令式见第 10 章。</p>",
       "locales": {
         "fr": {
-          "title": "Le pronom réfléchi à l'impératif (reconnaissance)",
-          "body": "<p>À l'impératif affirmatif d'un verbe pronominal, le pronom réfléchi passe après le verbe et se relie par un trait d'union ; à la 2e personne du singulier, te devient toi, tandis que me/nous/vous restent inchangés. À l'impératif négatif, le pronom revient devant le verbe et reprend me/te.</p><p>Affirmatif :</p><ul><li>Lève-toi !</li><li>Asseyons-nous !</li><li>Dépêchez-vous !</li></ul><p>Négatif :</p><ul><li>Ne te lève pas !</li><li>Ne nous asseyons pas ici.</li><li>Ne vous dépêchez pas.</li></ul><p>Points de reconnaissance :</p><ul><li>Seul l'impératif affirmatif place le pronom après le verbe et transforme te en toi.</li><li>L'impératif négatif garde le pronom devant et emploie te, non toi.</li><li>Le pronom et le verbe sont reliés par un trait d'union : ne pas écrire « lève toi ».</li></ul><p>Attention : les pronoms objets ordinaires à l'impératif sont étudiés au chapitre 10.</p>"
+          "title": "Le pronom réfléchi à l'impératif",
+          "body": "<p>À l'impératif affirmatif d'un verbe pronominal, le pronom réfléchi passe après le verbe et se relie par un trait d'union ; à la 2e personne du singulier, te devient toi, tandis que me/nous/vous restent inchangés. À l'impératif négatif, le pronom revient devant le verbe et reprend me/te.</p><p>Affirmatif :</p><ul><li>Lève-toi !</li><li>Asseyons-nous !</li><li>Dépêchez-vous !</li></ul><p>Négatif :</p><ul><li>Ne te lève pas !</li><li>Ne nous asseyons pas ici.</li><li>Ne vous dépêchez pas.</li></ul><p>Points essentiels :</p><ul><li>Seul l'impératif affirmatif place le pronom après le verbe et transforme te en toi.</li><li>L'impératif négatif garde le pronom devant et emploie te, non toi.</li><li>Le pronom et le verbe sont reliés par un trait d'union : ne pas écrire « lève toi ».</li></ul><p>Attention : les pronoms objets ordinaires à l'impératif sont étudiés au chapitre 10.</p>"
         }
       }
     },
@@ -324,12 +324,12 @@
     },
     {
       "id": "pub-c11-pronominal-verbs-card-u7-2",
-      "title": "独立使用的重读代词（识别）",
-      "body": "<p>重读代词可以独立使用，不依附变位动词，常见于答语、感叹和列举。它的形式仍由所指人物的人称、性别和数决定。</p><ul><li>— Qui veut venir avec moi ? — Moi !（谁想跟我来？——我！）</li><li>— J'adore ce film. — Moi aussi.（我很喜欢这部电影。——我也是。）</li><li>Lui, toujours en retard !（他呀，总是迟到！）</li><li>Nous avons invité Marie, Paul et elle.（我们邀请了玛丽、保罗和她。）</li></ul><p>识别方法：</p><ul><li>看答语或列举中是否有独立的重读形式，而不是 me/te/le 等前置宾语代词。</li><li>确认它没有直接挂在变位动词前作宾语：Moi, je viens 中的 moi 是独立复指，不是宾语。</li><li>形式要与所指人物一致：男性用 lui，女性用 elle，混合复数用 eux。</li></ul><p>注意：不能把独立重读代词误当作新的句法主语。</p>",
+      "title": "独立使用的重读代词",
+      "body": "<p>重读代词可以独立使用，不依附变位动词，常见于答语、感叹和列举。它的形式仍由所指人物的人称、性别和数决定。</p><ul><li>— Qui veut venir avec moi ? — Moi !（谁想跟我来？——我！）</li><li>— J'adore ce film. — Moi aussi.（我很喜欢这部电影。——我也是。）</li><li>Lui, toujours en retard !（他呀，总是迟到！）</li><li>Nous avons invité Marie, Paul et elle.（我们邀请了玛丽、保罗和她。）</li></ul><p>判断方法：</p><ul><li>看答语或列举中是否有独立的重读形式，而不是 me/te/le 等前置宾语代词。</li><li>确认它没有直接挂在变位动词前作宾语：Moi, je viens 中的 moi 是独立复指，不是宾语。</li><li>形式要与所指人物一致：男性用 lui，女性用 elle，混合复数用 eux。</li></ul><p>注意：不能把独立重读代词误当作新的句法主语。</p>",
       "locales": {
         "fr": {
-          "title": "Emploi autonome des pronoms toniques (reconnaissance)",
-          "body": "<p>Le pronom tonique peut s'employer seul, sans dépendre d'un verbe conjugué, notamment dans les réponses, les exclamations et les énumérations. Sa forme dépend toujours de la personne, du genre et du nombre de la personne désignée.</p><ul><li>— Qui veut venir avec moi ? — Moi !</li><li>— J'adore ce film. — Moi aussi.</li><li>Lui, toujours en retard !</li><li>Nous avons invité Marie, Paul et elle.</li></ul><p>Méthode de reconnaissance :</p><ul><li>Repérer dans la réponse ou l'énumération une forme tonique autonome, et non un pronom objet antéposé comme me/te/le.</li><li>Vérifier qu'elle n'est pas directement rattachée devant un verbe conjugué comme objet : dans Moi, je viens, moi est une reprise autonome, non un objet.</li><li>La forme doit correspondre à la personne désignée : lui au masculin, elle au féminin, eux au pluriel mixte.</li></ul><p>Attention : ne pas prendre un pronom tonique autonome pour un nouveau sujet syntaxique.</p>"
+          "title": "Emploi autonome des pronoms toniques",
+          "body": "<p>Le pronom tonique peut s'employer seul, sans dépendre d'un verbe conjugué, notamment dans les réponses, les exclamations et les énumérations. Sa forme dépend toujours de la personne, du genre et du nombre de la personne désignée.</p><ul><li>— Qui veut venir avec moi ? — Moi !</li><li>— J'adore ce film. — Moi aussi.</li><li>Lui, toujours en retard !</li><li>Nous avons invité Marie, Paul et elle.</li></ul><p>Méthode :</p><ul><li>Repérer dans la réponse ou l'énumération une forme tonique autonome, et non un pronom objet antéposé comme me/te/le.</li><li>Vérifier qu'elle n'est pas directement rattachée devant un verbe conjugué comme objet : dans Moi, je viens, moi est une reprise autonome, non un objet.</li><li>La forme doit correspondre à la personne désignée : lui au masculin, elle au féminin, eux au pluriel mixte.</li></ul><p>Attention : ne pas prendre un pronom tonique autonome pour un nouveau sujet syntaxique.</p>"
         }
       }
     },
@@ -368,12 +368,12 @@
     },
     {
       "id": "pub-c11-pronominal-verbs-card-u7-6",
-      "title": "c'est + 重读代词：指人识别（识别）",
-      "body": "<p>c'est 后指人时，用重读代词完成识别或强调：C'est moi、C'est toi、C'est lui、C'est elle、C'est nous、C'est vous、C'est eux、C'est elles。</p><ul><li>Qui est-ce ? — C'est lui.（是谁？——是他。）</li><li>C'est elle, ma nouvelle voisine.（是她，我的新邻居。）</li><li>— Qui a téléphoné ? — C'est nous.（谁打的电话？——是我们。）</li><li>Ce sont eux qui ont gagné.（是他们赢了。）</li></ul><p>识别方法：</p><ul><li>c'est 后如果是人名或指人的重读代词，就是识别用法。</li><li>重读代词的形式要与所指人物一致：男性用 lui，女性用 elle，混合复数用 eux。</li><li>c'est 后的重读代词不充当新的句法主语，动词变位仍由 c'est/ce sont 承担。</li></ul><p>注意：ce 不是人称回指。</p>",
+      "title": "c'est + 重读代词：指人识别",
+      "body": "<p>c'est 后指人时，用重读代词完成识别或强调：C'est moi、C'est toi、C'est lui、C'est elle、C'est nous、C'est vous、C'est eux、C'est elles。</p><ul><li>Qui est-ce ? — C'est lui.（是谁？——是他。）</li><li>C'est elle, ma nouvelle voisine.（是她，我的新邻居。）</li><li>— Qui a téléphoné ? — C'est nous.（谁打的电话？——是我们。）</li><li>Ce sont eux qui ont gagné.（是他们赢了。）</li></ul><p>判断方法：</p><ul><li>c'est 后如果是人名或指人的重读代词，就是识别用法。</li><li>重读代词的形式要与所指人物一致：男性用 lui，女性用 elle，混合复数用 eux。</li><li>c'est 后的重读代词不充当新的句法主语，动词变位仍由 c'est/ce sont 承担。</li></ul><p>注意：ce 不是人称回指。</p>",
       "locales": {
         "fr": {
-          "title": "c'est + pronom tonique : identification d'une personne (reconnaissance)",
-          "body": "<p>Après c'est, on emploie un pronom tonique pour identifier ou mettre en relief une personne : C'est moi, C'est toi, C'est lui, C'est elle, C'est nous, C'est vous, C'est eux, C'est elles.</p><ul><li>Qui est-ce ? — C'est lui.</li><li>C'est elle, ma nouvelle voisine.</li><li>— Qui a téléphoné ? — C'est nous.</li><li>Ce sont eux qui ont gagné.</li></ul><p>Méthode de reconnaissance :</p><ul><li>Si c'est suivi d'un nom propre ou d'un pronom tonique désignant une personne, il s'agit d'une identification.</li><li>La forme du pronom tonique correspond à la personne désignée : lui masculin, elle féminin, eux pluriel mixte.</li><li>Le pronom tonique après c'est n'est pas un nouveau sujet syntaxique ; la conjugaison reste portée par c'est/ce sont.</li></ul><p>Attention : ce n'est pas un pronom de reprise personnelle.</p>"
+          "title": "c'est + pronom tonique : identification d'une personne",
+          "body": "<p>Après c'est, on emploie un pronom tonique pour identifier ou mettre en relief une personne : C'est moi, C'est toi, C'est lui, C'est elle, C'est nous, C'est vous, C'est eux, C'est elles.</p><ul><li>Qui est-ce ? — C'est lui.</li><li>C'est elle, ma nouvelle voisine.</li><li>— Qui a téléphoné ? — C'est nous.</li><li>Ce sont eux qui ont gagné.</li></ul><p>Méthode :</p><ul><li>Si c'est suivi d'un nom propre ou d'un pronom tonique désignant une personne, il s'agit d'une identification.</li><li>La forme du pronom tonique correspond à la personne désignée : lui masculin, elle féminin, eux pluriel mixte.</li><li>Le pronom tonique après c'est n'est pas un nouveau sujet syntaxique ; la conjugaison reste portée par c'est/ce sont.</li></ul><p>Attention : ce n'est pas un pronom de reprise personnelle.</p>"
         }
       }
     },
@@ -412,12 +412,12 @@
     },
     {
       "id": "pub-c11-pronominal-verbs-card-u8-4",
-      "title": "泛指主语的领属：son/sa/ses（识别）",
-      "body": "<p>泛指性主语（on、tout le monde、chacun 等）对应的主有形容词固定用 son、sa、ses，按所修饰名词的性数选形，而不按实际听话人是谁、群体多大来选。</p><ul><li>On doit ranger sa chambre.（每个人都该收拾自己的房间。）</li><li>Tout le monde prend son parapluie.（每个人都带自己的雨伞。）</li><li>Chacun a ses raisons.（每个人都有自己的理由。）</li><li>On aime ses amis.（人们爱自己的朋友。）</li></ul><p>识别方法：</p><ul><li>先确认主语是泛指性的（on、tout le monde、chacun）。</li><li>再看主有形容词修饰的名词性数：阳性单数 son，阴性单数 sa，复数 ses。</li><li>不要因为“实际有很多人”就换成 leur/leurs。</li></ul><p>注意：泛指主有者和具体第三人称主有者共用同一套形式，但语义不同。</p>",
+      "title": "泛指主语的领属：son/sa/ses",
+      "body": "<p>泛指性主语（on、tout le monde、chacun 等）对应的主有形容词固定用 son、sa、ses，按所修饰名词的性数选形，而不按实际听话人是谁、群体多大来选。</p><ul><li>On doit ranger sa chambre.（每个人都该收拾自己的房间。）</li><li>Tout le monde prend son parapluie.（每个人都带自己的雨伞。）</li><li>Chacun a ses raisons.（每个人都有自己的理由。）</li><li>On aime ses amis.（人们爱自己的朋友。）</li></ul><p>判断方法：</p><ul><li>先确认主语是泛指性的（on、tout le monde、chacun）。</li><li>再看主有形容词修饰的名词性数：阳性单数 son，阴性单数 sa，复数 ses。</li><li>不要因为“实际有很多人”就换成 leur/leurs。</li></ul><p>注意：泛指主有者和具体第三人称主有者共用同一套形式，但语义不同。</p>",
       "locales": {
         "fr": {
-          "title": "Possessifs avec sujet indéfini : son/sa/ses (reconnaissance)",
-          "body": "<p>Avec un sujet indéfini (on, tout le monde, chacun, etc.), le possessif est fixement son, sa ou ses, choisi selon le genre et le nombre du nom qu'il détermine, et non selon l'interlocuteur réel ou la taille du groupe.</p><ul><li>On doit ranger sa chambre.</li><li>Tout le monde prend son parapluie.</li><li>Chacun a ses raisons.</li><li>On aime ses amis.</li></ul><p>Méthode de reconnaissance :</p><ul><li>Vérifier d'abord que le sujet est indéfini (on, tout le monde, chacun).</li><li>Regarder ensuite le genre et le nombre du nom déterminé : son au masculin singulier, sa au féminin singulier, ses au pluriel.</li><li>Ne pas remplacer par leur/leurs sous prétexte qu'il y a « plusieurs personnes » en réalité.</li></ul><p>Attention : le possesseur indéfini et le possesseur précis de la 3e personne partagent les mêmes formes, mais leur sens diffère.</p>"
+          "title": "Possessifs avec sujet indéfini : son/sa/ses",
+          "body": "<p>Avec un sujet indéfini (on, tout le monde, chacun, etc.), le possessif est fixement son, sa ou ses, choisi selon le genre et le nombre du nom qu'il détermine, et non selon l'interlocuteur réel ou la taille du groupe.</p><ul><li>On doit ranger sa chambre.</li><li>Tout le monde prend son parapluie.</li><li>Chacun a ses raisons.</li><li>On aime ses amis.</li></ul><p>Méthode :</p><ul><li>Vérifier d'abord que le sujet est indéfini (on, tout le monde, chacun).</li><li>Regarder ensuite le genre et le nombre du nom déterminé : son au masculin singulier, sa au féminin singulier, ses au pluriel.</li><li>Ne pas remplacer par leur/leurs sous prétexte qu'il y a « plusieurs personnes » en réalité.</li></ul><p>Attention : le possesseur indéfini et le possesseur précis de la 3e personne partagent les mêmes formes, mais leur sens diffère.</p>"
         }
       }
     },
@@ -3286,11 +3286,11 @@
           ],
           "answer": 1,
           "translation": "我太喜欢这部电影了！——我也是。",
-          "explain": "独立答语用重读代词 moi，不依附变位动词；不能把宾语代词 me 或主语 je 直接放在 aussi 前。此用法只需识别。",
+          "explain": "独立答语用重读代词 moi，不依附变位动词；不能把宾语代词 me 或主语 je 直接放在 aussi 前。",
           "locales": {
             "fr": {
               "prompt": "Quelle réponse convient à « J'adore ce film ! » pour exprimer que l'on partage ce goût ?",
-              "explain": "Dans une réponse autonome, on emploie le pronom tonique moi, sans dépendance à un verbe conjugué ; on ne place pas directement le pronom objet me ni le pronom sujet je devant aussi. Cet emploi ne demande qu'à être reconnu."
+              "explain": "Dans une réponse autonome, on emploie le pronom tonique moi, sans dépendance à un verbe conjugué ; on ne place pas directement le pronom objet me ni le pronom sujet je devant aussi."
             }
           }
         },
@@ -3306,10 +3306,10 @@
           ],
           "answer": 2,
           "translation": "谁打的电话？——是他。",
-          "explain": "c'est 后指人做识别时用重读代词；Paul 是男性单数，用 lui。il 是主语代词，不能直接放在 c'est 后；le 是直接宾语代词。此用法只要求识别。",
+          "explain": "c'est 后指人做识别时用重读代词；Paul 是男性单数，用 lui。il 是主语代词，不能直接放在 c'est 后；le 是直接宾语代词。",
           "locales": {
             "fr": {
-              "explain": "Après c'est, on emploie un pronom tonique pour identifier une personne ; Paul est masculin singulier, d'où lui. il est un pronom sujet et ne se place pas directement après c'est ; le est un pronom COD. Cet emploi ne demande qu'à être reconnu."
+              "explain": "Après c'est, on emploie un pronom tonique pour identifier une personne ; Paul est masculin singulier, d'où lui. il est un pronom sujet et ne se place pas directement après c'est ; le est un pronom COD."
             }
           }
         }

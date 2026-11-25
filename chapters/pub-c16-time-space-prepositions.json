@@ -137,22 +137,22 @@
     },
     {
       "id": "pub-c16-time-space-prepositions-card-u2-6",
-      "title": "裸名地名例外（识别）",
+      "title": "裸名地名例外",
       "body": "<p>有些地名按常规似乎该带冠词，实际却不加冠词、直接使用 à 或 de，也不发生缩合。这类「裸名」形式只能按词条记，看到时认得即可。</p><ul><li>Cuba：aller à Cuba、venir de Cuba（不说 *au Cuba、*du Cuba）</li><li>Chypre：aller à Chypre、venir de Chypre</li><li>Malte：aller à Malte、venir de Malte</li><li>Madagascar：aller à Madagascar、venir de Madagascar</li></ul><p>这些名称不用 en，也不用 au/du。它们与「带冠词地名」的方向相反：一类是冠词必须保留并缩合，另一类是冠词不出现。</p><p>注意：这是词条性例外，不能由性别、数或首字母推导，也不要把它推广到其他地名。遇到新地名时查词典确认它属于哪一类。</p>",
       "locales": {
         "fr": {
-          "title": "Exceptions des noms de lieux sans article (reconnaissance)",
+          "title": "Exceptions des noms de lieux sans article",
           "body": "<p>Certains noms de lieux sembleraient devoir prendre un article selon la règle habituelle, mais s'emploient sans article, directement avec à ou de, et sans contraction. Ces formes « nues » s'apprennent par entrée lexicale ; il suffit de les reconnaître.</p><ul><li>Cuba : aller à Cuba, venir de Cuba (et non « au Cuba », « du Cuba »)</li><li>Chypre : aller à Chypre, venir de Chypre</li><li>Malte : aller à Malte, venir de Malte</li><li>Madagascar : aller à Madagascar, venir de Madagascar</li></ul><p>Ces noms n'emploient ni en ni au/du. Ils vont à l'inverse des noms de lieux avec article : dans un cas l'article est obligatoire et se contracte, dans l'autre il n'apparaît pas.</p><p>Attention : il s'agit d'exceptions lexicales, qu'on ne déduit ni du genre, ni du nombre, ni de l'initiale, et qu'on n'étend pas à d'autres noms de lieux. Pour un nouveau nom, vérifiez dans le dictionnaire à quelle catégorie il appartient.</p>"
         }
       }
     },
     {
       "id": "pub-c16-time-space-prepositions-card-u3-1",
-      "title": "日期表达：nous sommes le + 日期（识别）",
+      "title": "日期表达：nous sommes le + 日期",
       "body": "<p>表达日期时，本课要求认出的标准结构是 nous sommes le + 日期。nous sommes 是第一人称复数形式，日期前保留定冠词 le。</p><ul><li>Nous sommes le 5 mai.（今天是五月五日。）</li><li>Nous sommes le lundi 5 mai.（今天是五月五日，星期一。）</li><li>Nous sommes le premier janvier.（今天是一月一日。）</li></ul><p>日期中的「日」用序数词 premier（第一）表示每月一号，其余日子用基数词（二、三、四等）：le deux mars、le quatorze juillet。</p><p>识别要点：看到 nous sommes le... 就知道在说日期；日期前不能省略 le。问日期可以说 Quelle est la date aujourd'hui ?（今天几号？）</p><p>注意：日期结构用 nous sommes，钟点结构用 il est，两者不要混。这里只要求能认出日期表达，不要求自己写出完整日期。</p>",
       "locales": {
         "fr": {
-          "title": "Expression de la date : nous sommes le + date (reconnaissance)",
+          "title": "Expression de la date : nous sommes le + date",
           "body": "<p>Pour exprimer la date, la structure standard à reconnaître dans ce cours est nous sommes le + date. nous sommes est la première personne du pluriel ; l'article défini le se conserve devant la date.</p><ul><li>Nous sommes le 5 mai.</li><li>Nous sommes le lundi 5 mai.</li><li>Nous sommes le premier janvier.</li></ul><p>Pour le jour du mois, on emploie l'ordinal premier pour le 1er, puis les cardinaux pour les autres jours : le deux mars, le quatorze juillet.</p><p>Reconnaissance : la suite nous sommes le... signale une date ; le ne s'omet pas devant la date. Pour demander la date, on peut dire Quelle est la date aujourd'hui ?</p><p>Attention : la date emploie nous sommes, l'heure emploie il est : ne mélangez pas les deux. Ici, il suffit de reconnaître l'expression de la date, sans avoir à écrire une date complète.</p>"
         }
       }

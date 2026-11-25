@@ -126,11 +126,11 @@
     },
     {
       "id": "pub-c14-relative-clauses-card-u3-4",
-      "title": "复合关系代词消除歧义（识别）",
+      "title": "复合关系代词消除歧义",
       "body": "<p>当句中有两个名词都可能作先行词时，qui 不携带性数信息，可能造成指代不清。复合关系代词有明确的性和数，可以指明真正的先行词。</p><ul><li>J'ai parlé à la sœur de Paul, laquelle habite à Lyon.（我和保罗的姐姐说过话，她住在里昂。）——laquelle 是阴性单数，指 la sœur，不是 Paul。</li><li>J'ai rencontré le frère de Marie, lequel travaille à Paris.（我遇到了玛丽的那位兄弟，他在巴黎工作。）——lequel 是阳性单数，指 le frère。</li></ul><p>对比：</p><ul><li>J'ai parlé à la sœur de Paul, qui habite à Lyon.——qui 不显示性数，理论上可能指 sœur 或 Paul，容易产生歧义。</li></ul><p>要点：</p><ul><li>这是复合关系代词的附加功能，不是所有关系从句都必须使用。</li><li>只有两个候选先行词性数不同，或需要明确指代时，这种用法才有意义。</li><li>识别时看复合关系代词的性数，再回到句中找到性数一致的名词。</li></ul><p>注意：不要把所有 lequel 都解释为「消歧」，很多只是介词后的常规选择。</p>",
       "locales": {
         "fr": {
-          "title": "Les pronoms relatifs composés lèvent une ambiguïté (reconnaissance)",
+          "title": "Les pronoms relatifs composés lèvent une ambiguïté",
           "body": "<p>Quand deux noms de la phrase peuvent servir d'antécédent, qui ne porte aucune information de genre ni de nombre et peut rendre la référence ambiguë. Le pronom relatif composé, lui, a un genre et un nombre explicites, ce qui permet d'identifier le véritable antécédent.</p><ul><li>J'ai parlé à la sœur de Paul, laquelle habite à Lyon. — laquelle est féminin singulier et désigne la sœur, non Paul.</li><li>J'ai rencontré le frère de Marie, lequel travaille à Paris. — lequel est masculin singulier et désigne le frère.</li></ul><p>Comparaison :</p><ul><li>J'ai parlé à la sœur de Paul, qui habite à Lyon. — qui ne montre ni genre ni nombre et peut théoriquement renvoyer à la sœur ou à Paul, d'où une ambiguïté possible.</li></ul><p>Points essentiels :</p><ul><li>C'est une fonction supplémentaire du pronom composé ; toutes les relatives ne l'exigent pas.</li><li>Cet emploi n'a d'intérêt que si les deux antécédents possibles diffèrent en genre et en nombre, ou si l'on doit expliciter la référence.</li><li>Pour l'identification, regardez le genre et le nombre du pronom composé, puis cherchez dans la phrase le nom qui s'accorde.</li></ul><p>Attention : ne présentez pas tous les lequel comme des outils de désambiguïsation ; beaucoup ne sont que le choix ordinaire après une préposition.</p>"
         }
       }
@@ -159,11 +159,11 @@
     },
     {
       "id": "pub-c14-relative-clauses-card-u4-3",
-      "title": "ce dont 伪分裂句（识别）",
+      "title": "ce dont 伪分裂句",
       "body": "<p>ce dont 可以放在句首，先把话题化成分提出来，再用 c'est 补出具体内容。理解这种句子要抓住两点：dont 由后面动词或形容词的 de 搭配决定；c'est 后面的内容要保留该搭配需要的 de。</p><ul><li>Ce dont j'ai besoin, c'est de repos.（我需要的是休息。）——avoir besoin de → ce dont；c'est 后仍是 de repos</li><li>Ce dont elle est fière, c'est de son travail.（她引以为傲的是她的工作。）——être fier de</li><li>Ce dont nous parlons, c'est de ce projet.（我们谈的是这个项目。）——parler de</li></ul><p>不能说：</p><ul><li>*Ce que j'ai besoin, c'est de repos.——avoir besoin 要求 de，不能用 ce que</li><li>*Ce dont j'ai besoin, c'est repos.——c'est 后丢了搭配要求的 de</li><li>*Ce qui j'ai besoin, c'est de repos.——ce qui 只能作主语</li></ul><p>注意：本结构只用于 dont 的伪分裂，不是可以随意套用的 c'est...dont 框架；前置的话题成分与 c'est 后的内容必须语义对应。</p>",
       "locales": {
         "fr": {
-          "title": "Phrases clivées en ce dont (reconnaissance)",
+          "title": "Phrases clivées en ce dont",
           "body": "<p>ce dont peut être placé en tête de phrase pour introduire le thème, puis c'est précise le contenu. Pour comprendre, retenez deux points : dont dépend de la construction du verbe ou de l'adjectif avec la préposition de qui suit ; après c'est, il faut conserver le de exigé par cette construction.</p><ul><li>Ce dont j'ai besoin, c'est de repos. — avoir besoin de → ce dont ; après c'est, on garde de repos.</li><li>Ce dont elle est fière, c'est de son travail. — être fier de</li><li>Ce dont nous parlons, c'est de ce projet. — parler de</li></ul><p>Formes fautives :</p><ul><li>*Ce que j'ai besoin, c'est de repos. — avoir besoin exige de, ce que ne convient pas.</li><li>*Ce dont j'ai besoin, c'est repos. — après c'est, le de exigé a disparu.</li><li>*Ce qui j'ai besoin, c'est de repos. — ce qui ne peut être que sujet.</li></ul><p>Attention : cette structure ne vaut que pour les clivées en dont ; ce n'est pas un cadre c'est...dont à appliquer librement. Le thème en tête et le contenu après c'est doivent se correspondre sémantiquement.</p>"
         }
       }
@@ -214,11 +214,11 @@
     },
     {
       "id": "pub-c14-relative-clauses-card-u5-4",
-      "title": "现在分词替代 qui 关系从句（识别）",
+      "title": "现在分词替代 qui 关系从句",
       "body": "<p>现在分词（-ant 形式）可以替代由 qui 引导的关系从句，表示主动或与主句同时进行的动作。替代后，先行词在语义上就是现在分词的逻辑主语。</p><ul><li>Les élèves travaillant sérieusement réussiront.（用功的学生会成功。）= Les élèves qui travaillent sérieusement réussiront.</li><li>J'ai vu une femme portant un chapeau rouge.（我看见一位戴红帽子的女士。）= ... qui portait un chapeau rouge.</li><li>Les enfants courant dans le jardin rient.（在花园里跑的孩子们在笑。）= Les enfants qui courent dans le jardin rient.</li></ul><p>识别要点：</p><ul><li>现在分词表达主动、同时进行的动作；不表示先于主句完成的动作。</li><li>先行词必须是现在分词的逻辑主语；如果不是，就不能这样替换。</li><li>现在分词作定语与副动词不同：副动词是 en + -ant，修饰主句动词，如 Il répond en souriant.（他微笑着回答。）</li></ul><p>注意：表示被动或已完成的动作时，不能用现在分词替代关系从句。</p>",
       "locales": {
         "fr": {
-          "title": "Le participe présent remplace une relative en qui (reconnaissance)",
+          "title": "Le participe présent remplace une relative en qui",
           "body": "<p>Le participe présent (forme en -ant) peut remplacer une relative introduite par qui, pour une action active ou simultanée à celle de la principale. Après remplacement, l'antécédent est le sujet logique du participe présent.</p><ul><li>Les élèves travaillant sérieusement réussiront. = Les élèves qui travaillent sérieusement réussiront.</li><li>J'ai vu une femme portant un chapeau rouge. = ... « qui » portait un chapeau rouge.</li><li>Les enfants courant dans le jardin rient. = Les enfants qui courent dans le jardin rient.</li></ul><p>Points de reconnaissance :</p><ul><li>Le participe présent exprime une action active et simultanée ; il n'exprime pas une action achevée avant la principale.</li><li>L'antécédent doit être le sujet logique du participe présent ; sinon, le remplacement est impossible.</li><li>Le participe présent épithète diffère du gérondif : le gérondif est en + -ant et modifie le verbe de la principale, comme Il répond en souriant.</li></ul><p>Attention : pour une action passive ou achevée, on ne peut pas remplacer la relative par un participe présent.</p>"
         }
       }

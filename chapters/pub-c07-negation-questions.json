@@ -104,12 +104,12 @@
     },
     {
       "id": "pub-c07-negation-questions-card-u2-5",
-      "title": "部分否定的范围：否定数量或程度，不等于否定存在（仅识别）",
-      "body": "<p>部分否定只否定数量、程度或句中的某一成分，并不否定事物本身的存在；绝对否定则否认宾语所表示事物的存在。</p><p>对比：</p><ul><li>Je ne bois pas de café.（我不喝咖啡。）——绝对否定，宾语不存在。</li><li>Je ne bois pas beaucoup de café.（我不太喝咖啡。）——部分否定，否定数量程度，可能仍喝一点。</li><li>Elle n'est pas très fatiguée.（她不太累。）——否定程度。</li><li>Je n'aime pas le café.（我不喜欢咖啡。）——否定整个喜好，定冠词保留。</li></ul><p>冠词与 de 的选择不能只按「否定」一刀切：</p><ul><li>定冠词、主有形容词、指示形容词通常保留。</li><li>不定冠词或部分冠词在绝对否定直接宾语时通常变 de。</li><li>数量或程度副词本身也可能要求 de：Il n'a pas beaucoup d'amis.（他朋友不多。）这里的 de 并不表示绝对否定。</li></ul><p>要点（仅要求识别）：</p><ul><li>看到 de 不要立刻判断为「绝对否定」；要同时看否定词类型、否定范围和固定搭配。</li><li>部分否定与绝对否定的语义不同，不能互相改写。</li></ul>",
+      "title": "部分否定：不喝咖啡，还是喝得不多？",
+      "body": "<p>读否定句时，先看哪一部分被否定。比如「我咖啡喝得不多」只否定喝得多，属于部分否定。</p><ul><li>Je ne bois pas de café.（我不喝咖啡。）——否定喝咖啡这件事。</li><li>Je ne bois pas beaucoup de café.（我咖啡喝得不多。）——只否定喝得多，可能还是会喝一点。</li><li>Elle n'est pas très fatiguée.（她不太累。）——否定的是「很累」的程度。</li><li>Je n'aime pas le café.（我不喜欢咖啡。）——否定的是喜好，定冠词保留。</li></ul><p>冠词与 de 的选择也要看句子结构：</p><ul><li>定冠词、主有形容词、指示形容词通常保留。</li><li>不定冠词或部分冠词在直接宾语被完全否定时通常变 de，如 pas de café。</li><li>数量表达本身也可能要求 de：Il n'a pas beaucoup d'amis.（他朋友不多。）这里的 de 属于 beaucoup de。</li></ul><p>读到 de 时，先看它是否属于 beaucoup de 这样的数量表达，再判断否定的是哪一部分。</p>",
       "locales": {
         "fr": {
-          "title": "Portée de la négation partielle : nier une quantité ou un degré n'est pas nier l'existence (reconnaissance seulement)",
-          "body": "<p>La négation partielle ne nie qu'une quantité, un degré ou un élément de la phrase ; elle ne nie pas l'existence de la chose elle-même. La négation absolue, elle, nie l'existence de l'objet désigné par le complément.</p><p>Comparaison :</p><ul><li>Je ne bois pas de café. — Négation absolue ; l'objet n'existe pas.</li><li>Je ne bois pas beaucoup de café. — Négation partielle ; la quantité ou le degré est nié, mais on peut encore en boire un peu.</li><li>Elle n'est pas très fatiguée. — Négation du degré.</li><li>Je n'aime pas le café. — Négation du goût en général ; l'article défini est conservé.</li></ul><p>Le choix de l'article ou de de ne se décide pas uniquement sur la présence d'une négation :</p><ul><li>L'article défini, l'adjectif possessif et l'adjectif démonstratif sont généralement conservés.</li><li>L'article indéfini ou partitif devient généralement de devant un complément d'objet direct nié de façon absolue.</li><li>Un adverbe de quantité ou de degré peut lui-même appeler de : Il n'a pas beaucoup d'amis. Ici, de ne marque pas une négation absolue.</li></ul><p>À retenir (reconnaissance seulement) :</p><ul><li>Ne concluez pas immédiatement à une négation absolue en voyant de ; tenez compte du type de négation, de sa portée et des expressions figées.</li><li>Négation partielle et négation absolue ont des sens différents et ne sont pas interchangeables.</li></ul>"
+          "title": "Négation partielle : pas de café ou pas beaucoup de café ?",
+          "body": "<p>En lisant une phrase négative, repérez sur quoi porte la négation. Dans « Je ne bois pas beaucoup de café », seule la quantité est visée : c'est une négation partielle.</p><ul><li>Je ne bois pas de café. — La négation porte sur le fait de boire du café.</li><li>Je ne bois pas beaucoup de café. — La négation porte sur la quantité : je peux en boire un peu.</li><li>Elle n'est pas très fatiguée. — La négation porte sur le degré de fatigue.</li><li>Je n'aime pas le café. — La négation porte sur le goût ; l'article défini est conservé.</li></ul><p>Le choix entre l'article et « de » dépend aussi de la construction :</p><ul><li>L'article défini, l'adjectif possessif et l'adjectif démonstratif sont généralement conservés.</li><li>Quand la négation exclut toute quantité du complément d'objet direct, l'article indéfini ou partitif devient généralement de, comme dans pas de café.</li><li>Une expression de quantité peut aussi appeler de : Il n'a pas beaucoup d'amis. Ici, de fait partie de beaucoup de.</li></ul><p>Quand vous rencontrez « de », vérifiez s'il fait partie d'une expression de quantité comme « beaucoup de », puis repérez sur quoi porte la négation.</p>"
         }
       }
     },
@@ -302,12 +302,12 @@
     },
     {
       "id": "pub-c07-negation-questions-card-u5-9",
-      "title": "问号与感叹号：按交际功能选择（仅识别）",
-      "body": "<p>同一个词或结构，句末标点不同，句子的交际功能也不同。</p><ul><li>Tu viens ?（你来吗？）→ 提问，期待回答。</li><li>Tu viens !（你来啦！）→ 感叹，表达惊讶、喜悦等。</li><li>Quel beau paysage !（多美的风景啊！）→ 感叹形容词 quel 引导的感叹句用感叹号。</li><li>Est-ce que tu viens ?（你来吗？）→ 疑问结构，用问号。</li></ul><p>判断依据：先看句子是否在提问、是否需要对方回答；再选问号。表达强烈情感、评价或惊叹时用感叹号。不能只根据词形判断，也不能把问号和感叹号混用。</p>",
+      "title": "问号与感叹号：在提问还是在感叹？",
+      "body": "<p>同样的词语，换个句末标点，说话人的意思就可能不同。</p><ul><li>Tu viens ?（你来吗？）→ 提问，期待回答。</li><li>Tu viens !（你来啦！）→ 感叹，表达惊讶、喜悦等。</li><li>Quel beau paysage !（多美的风景啊！）→ 感叹形容词 quel 引导的感叹句用感叹号。</li><li>Est-ce que tu viens ?（你来吗？）→ 疑问结构，用问号。</li></ul><p>读到这些句子时，结合标点和上下文，分清说话人是在询问，还是在表达惊讶、喜悦等感受。</p>",
       "locales": {
         "fr": {
-          "title": "Point d'interrogation et point d'exclamation : choisir selon la fonction communicative (reconnaissance seulement)",
-          "body": "<p>Avec les mêmes mots ou la même structure, un signe de ponctuation final différent change la fonction communicative de la phrase.</p><ul><li>Tu viens ? → question, on attend une réponse.</li><li>Tu viens ! → exclamation, surprise, joie, etc.</li><li>Quel beau paysage ! → l'exclamation introduite par l'adjectif exclamatif quel se termine par un point d'exclamation.</li><li>Est-ce que tu viens ? → structure interrogative, point d'interrogation.</li></ul><p>Critère : vérifiez d'abord si la phrase pose une question et attend une réponse ; choisissez alors le point d'interrogation. Pour exprimer une émotion forte, une évaluation ou l'étonnement, employez le point d'exclamation. On ne décide pas sur la seule forme des mots et on ne mélange pas les deux signes.</p>"
+          "title": "Point d'interrogation et point d'exclamation : question ou exclamation ?",
+          "body": "<p>Avec les mêmes mots, un changement de ponctuation finale peut changer l'intention de la personne qui parle.</p><ul><li>Tu viens ? → question, on attend une réponse.</li><li>Tu viens ! → exclamation, surprise, joie, etc.</li><li>Quel beau paysage ! → l'exclamation introduite par l'adjectif exclamatif quel se termine par un point d'exclamation.</li><li>Est-ce que tu viens ? → structure interrogative, point d'interrogation.</li></ul><p>En lisant ces phrases, appuyez-vous sur la ponctuation et le contexte pour savoir si la personne pose une question ou exprime une émotion, comme la surprise ou la joie.</p>"
         }
       }
     },
@@ -4268,7 +4268,7 @@
     },
     {
       "id": "pub-c07-negation-questions-l8",
-      "title": "否定代词与限定词的位置（识别）",
+      "title": "personne、rien 和 nulle part 的位置",
       "kind": "lesson",
       "source": "原创编写，待人工审校",
       "questions": [
@@ -4332,7 +4332,7 @@
       ],
       "locales": {
         "fr": {
-          "title": "Place des pronoms et déterminants négatifs (reconnaissance)"
+          "title": "Place de personne, rien et nulle part"
         }
       }
     }

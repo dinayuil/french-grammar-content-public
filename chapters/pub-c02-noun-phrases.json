@@ -105,7 +105,7 @@
     {
       "id": "pub-c02-noun-phrases-card-u4-1",
       "title": "-age 例外与按词确认的词尾变化",
-      "body": "<p>这一组变化都只适用于部分词，不能从一个词推到整类。-age 通常提示阳性，但有阴性例外：une page（一页）、une plage（海滩）、une cage（笼子）、une rage（狂怒）、une image（图像）；例外不止这些。</p><p>-c → -que：un Turc → une Turque（土耳其人，名词）；但形容词 blanc → blanche（白的）、sec → sèche（干的）走另一条变化，不能类推。</p><p>-et → -ette：un cadet → une cadette（军校学员、幼子，名词）双写 t；形容词 complet → complète（完整的）不双写 t，只把 -et 写成 -ète。</p><p>-f → -ve：un veuf → une veuve（鳏夫 → 寡妇，名词）、un sportif → une sportive（运动员，名词）；但 un chef → une cheffe（厨师 → 女厨师）双写 f 再加 -e，要按词记。</p><p>-x → -se：形容词 heureux → heureuse（幸福的）可作为 -x → -se 的识别例。形容词 roux → rousse（红棕色的）和 doux → douce（柔软的）虽也以 -se/-ce 收尾，但属于按词确认的例外，不能归入普通 -x → -se 规则。名词的完整阴性体系以词条为准；形容词的阴性词形在形容词章节系统学习。</p>",
+      "body": "<p>这一组变化都只适用于部分词，不能从一个词推到整类。-age 通常提示阳性，但有阴性例外：une page（一页）、une plage（海滩）、une cage（笼子）、une rage（狂怒）、une image（图像）；例外不止这些。</p><p>-c → -que：un Turc → une Turque（土耳其人，名词）；但形容词 blanc → blanche（白的）、sec → sèche（干的）走另一条变化，不能类推。</p><p>-et → -ette：un cadet → une cadette（军校学员、幼子，名词）双写 t；形容词 complet → complète（完整的）不双写 t，只把 -et 写成 -ète。</p><p>-f → -ve：un veuf → une veuve（鳏夫 → 寡妇，名词）、un sportif → une sportive（运动员，名词）；但 un chef → une cheffe（厨师 → 女厨师）双写 f 再加 -e，要按词记。</p><p>-x → -se：形容词 heureux → heureuse（幸福的）可作为 -x → -se 的一个例子。形容词 roux → rousse（红棕色的）和 doux → douce（柔软的）虽也以 -se/-ce 收尾，但属于按词确认的例外，不能归入普通 -x → -se 规则。名词的完整阴性体系以词条为准；形容词的阴性词形在形容词章节系统学习。</p>",
       "locales": {
         "fr": {
           "title": "Exceptions de -age et terminaisons à vérifier mot par mot",
@@ -214,22 +214,22 @@
     },
     {
       "id": "pub-c02-noun-phrases-card-u8-3",
-      "title": "名词 + en + 名词：材质与形式（识别）",
+      "title": "名词 + en + 名词：材质与形式",
       "body": "<p>en + 名词（通常不带冠词）可说明材质、形式或语言：une bague en or（金戒指）、un pull en laine（羊毛衫）、un texte en français（法语文本）。</p><p>与 à 表用途、de 表材料/类别/所属区分：un verre à vin 是用途，un verre de vin 是内容；une bague en or 强调材质。有些材料表达中 de 和 en 都可能出现，不能机械替换，要看固定搭配和语义。</p>",
       "locales": {
         "fr": {
-          "title": "Nom + en + nom : matière et forme (reconnaissance)",
+          "title": "Nom + en + nom : matière et forme",
           "body": "<p>en + nom (généralement sans article) peut indiquer la matière, la forme ou la langue : une bague en or, un pull en laine, un texte en français.</p><p>Distinguez à pour l'usage, de pour la matière, la catégorie ou l'appartenance : un verre à vin indique l'usage, un verre de vin le contenu ; une bague en or insiste sur la matière. Dans certaines expressions de matière, de et en sont tous deux possibles : pas de remplacement mécanique, il faut regarder la collocation et le sens.</p>"
         }
       }
     },
     {
       "id": "pub-c02-noun-phrases-card-u8-4",
-      "title": "身体部位与外观：定冠词与识别边界",
+      "title": "身体部位与外观：定冠词与使用条件",
       "body": "<p>描述五官、头发、身体部位的外观时，常用定冠词而不是主有形容词：Elle a les yeux bleus.（她有一双蓝眼睛。）Il a les cheveux courts.（他留着短发。）</p><p>成对或多个部位用复数 les，单个部位用 le/la：Elle se lave les mains.（她洗手。）J'ai mal à la tête.（我头疼。）</p><p>代词式动词、avoir mal à、间接宾语人称代词等结构中，身体部位前通常用定冠词：Il se lave les mains. / J'ai mal à la tête.</p><p>注意：身体部位并非一概排斥不定冠词或主有形容词。强调所属、对比，或名词带形容词修饰时，主有形容词可以出现；真实法语中 des yeux bleus 在有些语境也成立。</p>",
       "locales": {
         "fr": {
-          "title": "Parties du corps et apparence : article défini et limites",
+          "title": "Parties du corps et apparence : article défini et conditions d'emploi",
           "body": "<p>Pour décrire l'apparence des yeux, des cheveux ou d'une partie du corps, on emploie souvent l'article défini plutôt qu'un possessif : Elle a les yeux bleus. Il a les cheveux courts.</p><p>On emploie les au pluriel pour des parties par paire ou multiples, et le/la au singulier pour une partie unique : Elle se lave les mains. J'ai mal à la tête.</p><p>Avec un verbe pronominal, avoir mal à, un pronom complément d'objet indirect et d'autres structures, la partie du corps est normalement précédée de l'article défini : Il se lave les mains. / J'ai mal à la tête.</p><p>Attention : les parties du corps n'excluent pas systématiquement l'article indéfini ni le possessif. Quand on insiste sur l'appartenance, qu'on oppose deux personnes ou qu'un adjectif qualifie le nom, le possessif peut apparaître ; en français réel, des yeux bleus est aussi possible dans certains contextes.</p>"
         }
       }
@@ -1213,10 +1213,10 @@
           ],
           "answer": 0,
           "translation": "下列哪一组遵循 -et → -ette 的变化？",
-          "explain": "cadet → cadette 双写 t 再加 -e；complet → complète、secret → secrète、inquiet → inquiète 不双写 t，但词尾 -et 变 -ète，重音要写。这里只识别词形变化，不把 cadet 当成名词性别产出任务。",
+          "explain": "cadet → cadette 双写 t 再加 -e；complet → complète、secret → secrète、inquiet → inquiète 不双写 t，但词尾 -et 变 -ète，重音要写。本题只比较词形变化，不要求写出 cadet 的阴性名词形式。",
           "locales": {
             "fr": {
-              "explain": "cadet → cadette double le t et ajoute -e ; complet → complète, secret → secrète, inquiet → inquiète ne doublent pas le t, mais -et devient -ète avec l'accent. Cette question ne vérifie que la forme, sans demander de produire un nom féminin."
+              "explain": "cadet → cadette double le t et ajoute -e ; complet → complète, secret → secrète, inquiet → inquiète ne doublent pas le t, mais -et devient -ète avec l'accent. Cette question compare seulement la forme, sans demander d'écrire le nom féminin correspondant."
             }
           }
         },
@@ -1251,7 +1251,7 @@
           ],
           "answer": 2,
           "translation": "形容词「heureux」的正确阴性形式是？",
-          "explain": "heureux 是形容词，部分 -x 结尾形容词变 -se：heureux → heureuse；但 roux → rousse、doux → douce、vieux → vieille 等结果不同，不能把 -x → -se 当成通则。本题只识别形容词，不涉及名词。",
+          "explain": "heureux 是形容词，部分 -x 结尾形容词变 -se：heureux → heureuse；但 roux → rousse、doux → douce、vieux → vieille 等结果不同，不能把 -x → -se 当成通则。本题考查形容词 heureux 的词形变化，不涉及名词。",
           "locales": {
             "fr": {
               "explain": "heureux est un adjectif ; certains adjectifs en -x passent à -se : heureux → heureuse ; mais roux → rousse, doux → douce, vieux → vieille donnent d'autres résultats : -x → -se n'est pas une règle générale. Cette question ne porte que sur l'adjectif, pas sur les noms."
@@ -1360,7 +1360,7 @@
         {
           "id": "pub-c02-noun-phrases-l5-q7",
           "type": "choice",
-          "prompt": "识别 -eu 的少数 -s 复数例外：下列哪一组是 pneu 和 bleu 的正确复数？",
+          "prompt": "下列哪一组是 pneu 和 bleu 的正确复数？",
           "options": [
             "pneux ; bleux",
             "pneus ; bleus",
@@ -1368,12 +1368,12 @@
             "pneux ; bleus"
           ],
           "answer": 1,
-          "translation": "识别 pneu 和 bleu 的复数例外（只识别，不要求推广到其他 -eu 词）。",
-          "explain": "pneu 和 bleu 是 -eu 加 -s 的少数例外：pneus、bleus；多数 -eu 名词加 -x，如 jeu → jeux。这里只要求识别这组例外，不能据此把其他 -eu 名词都改成加 -s。",
+          "translation": "pneu 和 bleu 的正确复数形式。",
+          "explain": "pneu 和 bleu 是 -eu 加 -s 的少数例外：pneus、bleus；多数 -eu 名词加 -x，如 jeu → jeux。这组例外只需能认出 pneus、bleus 的形式，不能据此把其他 -eu 名词都改成加 -s。",
           "locales": {
             "fr": {
-              "prompt": "Reconnaissez les exceptions en -s de -eu : laquelle de ces séries donne le pluriel correct de pneu et bleu ?",
-              "explain": "pneu et bleu sont des exceptions en -s parmi les mots en -eu : pneus, bleus ; la plupart des noms en -eu ajoutent -x, comme jeu → jeux. Cette question ne demande que de reconnaître cette série d'exceptions, sans l'étendre aux autres mots en -eu."
+              "prompt": "Laquelle de ces séries donne le pluriel correct de pneu et bleu ?",
+              "explain": "pneu et bleu sont des exceptions en -s parmi les mots en -eu : pneus, bleus ; la plupart des noms en -eu ajoutent -x, comme jeu → jeux. Il suffit ici de retenir les formes pneus, bleus, sans étendre cette exception aux autres mots en -eu."
             }
           }
         },
@@ -2241,7 +2241,7 @@
         {
           "id": "pub-c02-noun-phrases-l8-q12",
           "type": "choice",
-          "prompt": "识别：按代词式动词的身体部位表达，Il se lave ___ mains. 选择最符合本课模式的冠词。",
+          "prompt": "按代词式动词的身体部位表达，Il se lave ___ mains. 选择最符合本课模式的冠词。",
           "options": [
             "les",
             "ses",
@@ -2249,19 +2249,19 @@
             "la"
           ],
           "answer": 0,
-          "translation": "识别代词式动词后身体部位前的冠词选择。",
-          "explain": "代词式动词 se laver 后，身体部位通常用定冠词 les：Il se lave les mains。ses 强调所属，不是本课模式；des 本身可作复数不定冠词，也能与复数 mains 搭配，但不符合本题指定的定冠词模式；la 与复数 mains 不配合。本题只要求识别，不要求产出代词式句子。",
+          "translation": "选择代词式动词后身体部位前的冠词。",
+          "explain": "代词式动词 se laver 后，身体部位通常用定冠词 les：Il se lave les mains。ses 强调所属，不是本课模式；des 本身可作复数不定冠词，也能与复数 mains 搭配，但不符合本题指定的定冠词模式；la 与复数 mains 不配合。",
           "locales": {
             "fr": {
-              "prompt": "Reconnaissez l'article à employer devant une partie du corps avec un verbe pronominal : Il se lave ___ mains. Choisissez l'article qui correspond au modèle de la leçon.",
-              "explain": "Après le verbe pronominal se laver, la partie du corps est normalement précédée de l'article défini les : Il se lave les mains. ses insiste sur l'appartenance et ne correspond pas au modèle de la leçon ; des peut être article indéfini pluriel et se construire avec mains, mais ne correspond pas au modèle défini demandé ; la ne s'accorde pas avec le pluriel mains. Cette question ne demande que de reconnaître, pas de produire une phrase pronominale."
+              "prompt": "Quel article employer devant une partie du corps avec un verbe pronominal ? Il se lave ___ mains. Choisissez l'article qui correspond au modèle de la leçon.",
+              "explain": "Après le verbe pronominal se laver, la partie du corps est normalement précédée de l'article défini les : Il se lave les mains. ses insiste sur l'appartenance et ne correspond pas au modèle de la leçon ; des peut être article indéfini pluriel et se construire avec mains, mais ne correspond pas au modèle défini demandé ; la ne s'accorde pas avec le pluriel mains."
             }
           }
         },
         {
           "id": "pub-c02-noun-phrases-l8-q13",
           "type": "choice",
-          "prompt": "识别：un pull en laine 中 en 引出的补语表示什么？",
+          "prompt": "un pull en laine 中 en 引出的补语表示什么？",
           "options": [
             "用途",
             "材质",
@@ -2269,12 +2269,12 @@
             "数量"
           ],
           "answer": 1,
-          "translation": "识别 en 补语在“羊毛衫”中的功能。",
-          "explain": "en + 名词（通常不带冠词）说明材质/形式：un pull en laine 表示羊毛材质。à 常表用途，de 可表所属/类别/材料；有些材料表达 de 和 en 都可能，需按固定搭配判断。本题只要求识别 en 材质功能。",
+          "translation": "en 补语在“羊毛衫”中的功能。",
+          "explain": "en + 名词（通常不带冠词）说明材质/形式：un pull en laine 表示羊毛材质。à 常表用途，de 可表所属/类别/材料；有些材料表达 de 和 en 都可能，需按固定搭配判断。本题只要求判断 en 在这里表示材质。",
           "locales": {
             "fr": {
-              "prompt": "Reconnaissez ce que le complément introduit par en exprime dans un pull en laine.",
-              "explain": "en + nom (généralement sans article) indique la matière ou la forme : un pull en laine désigne la matière laine. à indique souvent l'usage ; de peut indiquer l'appartenance, la catégorie ou la matière ; certaines expressions de matière admettent de et en, à décider selon la collocation. Cette question ne demande que de reconnaître la fonction « matière » de en."
+              "prompt": "Qu'exprime le complément introduit par en dans un pull en laine ?",
+              "explain": "en + nom (généralement sans article) indique la matière ou la forme : un pull en laine désigne la matière laine. à indique souvent l'usage ; de peut indiquer l'appartenance, la catégorie ou la matière ; certaines expressions de matière admettent de et en, à décider selon la collocation. Cette question demande seulement de préciser le rôle de en dans un pull en laine : la matière."
             }
           }
         },
@@ -2671,7 +2671,7 @@
         {
           "id": "pub-c02-noun-phrases-l9-q16",
           "type": "choice",
-          "prompt": "识别本课给出的称呼复数：作为称呼语，Madame 的复数形式是：",
+          "prompt": "作为称呼语，Madame 的复数形式是：",
           "options": [
             "Madames",
             "Mesdames",
@@ -2679,12 +2679,12 @@
             "Mesdemoiselles"
           ],
           "answer": 1,
-          "translation": "识别称呼 Madame 的复数形式。",
-          "explain": "作为称呼/称谓，Madame 的复数对应是 Mesdames；它是词汇性复数，不靠加 -s。Dames 是另一个名词 dame 的复数，Mesdemoiselles 是 Mademoiselle 的复数。本题只识别称呼形式，不构成 une/des 名词短语。",
+          "translation": "称呼语 Madame 的复数形式。",
+          "explain": "作为称呼/称谓，Madame 的复数对应是 Mesdames；它是词汇性复数，不靠加 -s。Dames 是另一个名词 dame 的复数，Mesdemoiselles 是 Mademoiselle 的复数。本题只问称呼语 Mesdames 的形式，不要求构成 une/des 名词短语。",
           "locales": {
             "fr": {
-              "prompt": "Reconnaissez le pluriel de l'appellatif donné dans cette leçon : comme terme d'adresse, le pluriel de Madame est :",
-              "explain": "Comme appellatif ou terme d'adresse, le pluriel de Madame est Mesdames : c'est un pluriel lexical, sans -s. Dames est le pluriel d'un autre nom, dame, et Mesdemoiselles celui de Mademoiselle. Cette question ne demande que de reconnaître la forme d'adresse, pas de construire un groupe une/des."
+              "prompt": "Comme terme d'adresse, le pluriel de Madame est :",
+              "explain": "Comme appellatif ou terme d'adresse, le pluriel de Madame est Mesdames : c'est un pluriel lexical, sans -s. Dames est le pluriel d'un autre nom, dame, et Mesdemoiselles celui de Mademoiselle. Cette question porte seulement sur la forme d'adresse Mesdames, sans demander de construire un groupe une/des."
             }
           }
         }
@@ -2866,7 +2866,7 @@
         {
           "id": "pub-c02-noun-phrases-x1-q9",
           "type": "choice",
-          "prompt": "识别：un livre 与 une livre 的意义差别是：",
+          "prompt": "un livre 与 une livre 的意义差别是：",
           "options": [
             "un livre = 一本书；une livre = 一磅（重量单位）",
             "un livre = 一磅；une livre = 一本书",
@@ -2874,11 +2874,11 @@
             "un livre = 书；une livre = 书店"
           ],
           "answer": 0,
-          "translation": "识别两个短语的意义差别。",
+          "translation": "两个短语的意义差别。",
           "explain": "livre 的性别改变词义：un livre 是“书”，une livre 是“磅”（重量单位，也可指旧货币单位）。这是词汇性别对，不是同一意义的两种冠词。",
           "locales": {
             "fr": {
-              "prompt": "Reconnaissez la différence de sens entre un livre et une livre :",
+              "prompt": "Quelle est la différence de sens entre un livre et une livre ?",
               "explain": "Le genre change le sens de livre : un livre est « un ouvrage », une livre est « une livre » (unité de poids, aussi ancienne unité monétaire). C'est une paire lexicale où le genre distingue le sens, non deux articles pour un même sens."
             }
           }
@@ -3059,7 +3059,7 @@
         {
           "id": "pub-c02-noun-phrases-x2-q8",
           "type": "choice",
-          "prompt": "识别：Elle se brosse ___ dents.（她刷牙。）按代词式动词的身体部位表达，选择最符合本课模式的冠词。",
+          "prompt": "Elle se brosse ___ dents.（她刷牙。）按代词式动词的身体部位表达，选择最符合本课模式的冠词。",
           "options": [
             "ses",
             "des",
@@ -3067,12 +3067,12 @@
             "les"
           ],
           "answer": 3,
-          "translation": "识别“她刷牙”中身体部位前的冠词选择。",
-          "explain": "se brosser 后身体部位通常用定冠词 les：Elle se brosse les dents。ses 强调所属；des 是复数不定冠词，形式本身能与 dents 搭配，但不符合本题指定的定冠词模式；la 与复数 dents 不配合。仅识别，不要求产出代词式句子。",
+          "translation": "“她刷牙”中身体部位前的冠词选择。",
+          "explain": "se brosser 后身体部位通常用定冠词 les：Elle se brosse les dents。ses 强调所属；des 是复数不定冠词，形式本身能与 dents 搭配，但不符合本题指定的定冠词模式；la 与复数 dents 不配合。",
           "locales": {
             "fr": {
-              "prompt": "Reconnaissez : Elle se brosse ___ dents. (action de se brosser les dents) Choisissez, pour la partie du corps après un verbe pronominal, l'article qui correspond au modèle de la leçon.",
-              "explain": "Après se brosser, la partie du corps est normalement précédée de l'article défini les : Elle se brosse les dents. ses insiste sur l'appartenance ; des est l'article indéfini pluriel et peut se construire avec dents, mais ne correspond pas au modèle défini demandé ; la ne s'accorde pas avec le pluriel dents. Cette question ne demande que de reconnaître, pas de produire une phrase pronominale."
+              "prompt": "Elle se brosse ___ dents. (action de se brosser les dents) Choisissez, pour la partie du corps après un verbe pronominal, l'article qui correspond au modèle de la leçon.",
+              "explain": "Après se brosser, la partie du corps est normalement précédée de l'article défini les : Elle se brosse les dents. ses insiste sur l'appartenance ; des est l'article indéfini pluriel et peut se construire avec dents, mais ne correspond pas au modèle défini demandé ; la ne s'accorde pas avec le pluriel dents."
             }
           }
         },

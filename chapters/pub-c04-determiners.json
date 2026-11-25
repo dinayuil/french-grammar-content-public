@@ -148,12 +148,12 @@
     },
     {
       "id": "pub-c04-determiners-card-u6-3",
-      "title": "quelque + 单数：只作识别",
-      "body": "<p>quelque 放在单数名词前，表示“某个、某一个”或“一点、某种”，本身不变形。这个用法在现代法语中偏书面、固定，属于识别性知识。</p><ul><li>quelque temps（一段时间）</li><li>quelque raison（某个理由）</li><li>quelque détail（某个细节）</li></ul><p>例：Il reste quelque temps à Paris.（他在巴黎待一段时间。）Pour quelque raison, elle garde le silence.（因为某个理由，她保持沉默。）</p><p>注意：单数 quelque 与复数 quelques 只差一个 -s，但意义和搭配不同：quelque + 单数表示“某个、一点”；quelques + 复数表示“几个”。不要把 quelque 当副词“大约”使用。</p>",
+      "title": "quelque + 单数：表示“某个、一点”",
+      "body": "<p>quelque 放在单数名词前，表示“某个、某一个”或“一点、某种”，本身不变形。这个用法在现代法语中偏书面、固定，阅读时能看懂即可。</p><ul><li>quelque temps（一段时间）</li><li>quelque raison（某个理由）</li><li>quelque détail（某个细节）</li></ul><p>例：Il reste quelque temps à Paris.（他在巴黎待一段时间。）Pour quelque raison, elle garde le silence.（因为某个理由，她保持沉默。）</p><p>注意：单数 quelque 与复数 quelques 只差一个 -s，但意义和搭配不同：quelque + 单数表示“某个、一点”；quelques + 复数表示“几个”。不要把 quelque 当副词“大约”使用。</p>",
       "locales": {
         "fr": {
-          "title": "quelque + singulier : reconnaissance seulement",
-          "body": "<p>quelque placé devant un nom singulier signifie « un certain, quelque » ou « un peu de, une sorte de » ; il ne varie pas. Cet emploi est plutôt littéraire et figé en français moderne : il s'agit d'une connaissance de reconnaissance.</p><ul><li>quelque temps</li><li>quelque raison</li><li>quelque détail</li></ul><p>Ex. : Il reste quelque temps à Paris. Pour quelque raison, elle garde le silence.</p><p>Attention : quelque au singulier et quelques au pluriel ne diffèrent que par un -s, mais leur sens et leur construction diffèrent : quelque + singulier signifie « un certain, un peu de » ; quelques + pluriel signifie « quelques ». N'employez pas quelque comme adverbe signifiant « environ ».</p>"
+          "title": "quelque + singulier : « un certain, un peu de »",
+          "body": "<p>quelque placé devant un nom singulier signifie « un certain, quelque » ou « un peu de, une sorte de » ; il ne varie pas. Cet emploi est plutôt littéraire et figé en français moderne : il suffit de le comprendre à la lecture.</p><ul><li>quelque temps</li><li>quelque raison</li><li>quelque détail</li></ul><p>Ex. : Il reste quelque temps à Paris. Pour quelque raison, elle garde le silence.</p><p>Attention : quelque au singulier et quelques au pluriel ne diffèrent que par un -s, mais leur sens et leur construction diffèrent : quelque + singulier signifie « un certain, un peu de » ; quelques + pluriel signifie « quelques ». N'employez pas quelque comme adverbe signifiant « environ ».</p>"
         }
       }
     },
@@ -203,11 +203,11 @@
     },
     {
       "id": "pub-c04-determiners-card-u8-2",
-      "title": "tout + 单数名词 =“每一个”（仅识别）",
+      "title": "tout + 单数名词 =“每一个”",
       "body": "<p>tout/toute + 单数名词可以表示“每一个、任何”，相当于 chaque，名词保持单数。</p><p>例：Tout travail mérite salaire.（任何工作都应得到报酬。）Toute peine mérite salaire.（任何辛苦都应有回报。）Tout étudiant doit avoir une carte.（每个学生都必须有学生证。）</p><p>要点：形式仍随名词的性（tout/toute），但名词是单数；这与复数限定词 tous les/toutes les 不同。</p>",
       "locales": {
         "fr": {
-          "title": "tout + nom singulier = « chaque » (reconnaissance)",
+          "title": "tout + nom singulier = « chaque »",
           "body": "<p>tout/toute + nom singulier peut signifier « chaque, n'importe quel » et correspond à chaque ; le nom reste au singulier.</p><p>Ex. : Tout travail mérite salaire. Toute peine mérite salaire. Tout étudiant doit avoir une carte.</p><p>Points essentiels : la forme suit le genre du nom (tout/toute), mais le nom est singulier ; c'est différent du déterminant pluriel tous les/toutes les.</p>"
         }
       }
@@ -236,11 +236,11 @@
     },
     {
       "id": "pub-c04-determiners-card-u8-5",
-      "title": "固定搭配中插入不定冠词加强程度（仅识别）",
+      "title": "固定搭配中插入不定冠词加强程度",
       "body": "<p>有些表达身体状况或感受的固定搭配，本来不用冠词；插入不定冠词 une 后加强程度，表示“非常……”。</p><ul><li>avoir peur → avoir une peur bleue（非常害怕）</li><li>avoir faim → avoir une faim de lion（饿极了）</li><li>avoir soif → avoir une soif terrible（渴极了）</li></ul><p>例：Il a une peur bleue de l'avion.（他非常害怕坐飞机。）Après le sport, elle a une faim de lion.（运动后，她饿极了。）</p><p>要点：这是固定搭配中的程度强调，不是“一个”的数量意义，也不能类推到所有名词。中性说法仍是不加冠词的 avoir peur / avoir faim / avoir soif。</p>",
       "locales": {
         "fr": {
-          "title": "Article indéfini d'insistance dans des expressions figées (reconnaissance)",
+          "title": "Article indéfini d'insistance dans des expressions figées",
           "body": "<p>Certaines expressions figées exprimant un état physique ou une sensation se construisent sans article ; l'insertion de l'article indéfini une renforce le degré et signifie « très... ».</p><ul><li>avoir peur → avoir une peur bleue (avoir très peur)</li><li>avoir faim → avoir une faim de lion (être affamé)</li><li>avoir soif → avoir une soif terrible (avoir très soif)</li></ul><p>Ex. : Il a une peur bleue de l'avion. Après le sport, elle a une faim de lion.</p><p>Points essentiels : c'est une insistance de degré dans une expression figée, non le sens quantitatif « un » ; on ne l'étend pas à tous les noms. La forme neutre reste avoir peur / avoir faim / avoir soif, sans article.</p>"
         }
       }
@@ -1436,10 +1436,10 @@
           ],
           "answer": 3,
           "translation": "在 « Pour quelque raison, elle garde le silence » 中，quelque 是什么意思？",
-          "explain": "quelque + 单数名词 raison 表示“某个、某一个”，相当于 une certaine raison；它不是复数的 quelques（几个），也不是 chaque。这里只要求识别这一书面用法。",
+          "explain": "quelque + 单数名词 raison 表示“某个、某一个”，相当于 une certaine raison；它不是复数的 quelques（几个），也不是 chaque。本题只要求读懂这一书面用法。",
           "locales": {
             "fr": {
-              "explain": "quelque + nom singulier raison signifie « une certaine raison », soit une certaine raison ; ce n'est ni le pluriel quelques (« quelques »), ni chaque. Cette question ne demande que de reconnaître cet emploi écrit."
+              "explain": "quelque + nom singulier raison signifie « une certaine raison », soit une certaine raison ; ce n'est ni le pluriel quelques (« quelques »), ni chaque. Cette question demande seulement de comprendre cet emploi écrit."
             }
           }
         }

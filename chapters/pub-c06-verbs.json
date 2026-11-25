@@ -313,12 +313,12 @@
     },
     {
       "id": "pub-c06-verbs-card-u6-3",
-      "title": "être + 基数词表数量（仅识别）",
-      "body": "<p>être 后面可以直接接基数词，说明主语所指的人或物的数量：</p><ul><li>Nous sommes cinq.（我们有五个人。）</li><li>Ils sont trois dans la famille.（他们家里有三个人。）</li><li>Ils sont six dans ce groupe.（这个小组有六个人。）</li></ul><p>要点（仅要求识别）：</p><ul><li>数词在这里是数量说明，不是形容词表语，也不表示身份。</li><li>不要与年龄混淆：Nous sommes cinq 是「我们五个人」；Nous avons cinq ans 是「我们五岁」。</li><li>也不表示时间：Il est trois heures 是「三点钟」，与 Ils sont trois 的数量结构不同。</li></ul><p>注意：表达「有几个人」也常用 il y a。</p>",
+      "title": "être + 基数词表数量",
+      "body": "<p>être 后面可以直接接基数词，说明主语所指的人或物的数量：</p><ul><li>Nous sommes cinq.（我们有五个人。）</li><li>Ils sont trois dans la famille.（他们家里有三个人。）</li><li>Ils sont six dans ce groupe.（这个小组有六个人。）</li></ul><p>要点：</p><ul><li>数词在这里是数量说明，不是形容词表语，也不表示身份。</li><li>不要与年龄混淆：Nous sommes cinq 是「我们五个人」；Nous avons cinq ans 是「我们五岁」。</li><li>也不表示时间：Il est trois heures 是「三点钟」，与 Ils sont trois 的数量结构不同。</li></ul><p>注意：表达「有几个人」也常用 il y a。</p>",
       "locales": {
         "fr": {
-          "title": "être + nombre cardinal pour exprimer une quantité (reconnaissance seulement)",
-          "body": "<p>être peut être suivi directement d'un nombre cardinal pour indiquer le nombre de personnes ou de choses désignées par le sujet :</p><ul><li>Nous sommes cinq.</li><li>Ils sont trois dans la famille.</li><li>Ils sont six dans ce groupe.</li></ul><p>Points essentiels (reconnaissance seulement) :</p><ul><li>Le nombre indique ici une quantité, non un adjectif attribut, et n'exprime pas l'identité.</li><li>Ne pas confondre avec l'âge : Nous sommes cinq signifie « nous sommes cinq personnes » ; Nous avons cinq ans signifie « nous avons cinq ans ».</li><li>Ce n'est pas non plus une expression de l'heure : Il est trois heures signifie « il est trois heures » et diffère de la structure de quantité Ils sont trois.</li></ul><p>Attention : pour dire « il y a plusieurs personnes », on emploie aussi couramment il y a.</p>"
+          "title": "être + nombre cardinal pour exprimer une quantité",
+          "body": "<p>être peut être suivi directement d'un nombre cardinal pour indiquer le nombre de personnes ou de choses désignées par le sujet :</p><ul><li>Nous sommes cinq.</li><li>Ils sont trois dans la famille.</li><li>Ils sont six dans ce groupe.</li></ul><p>Points essentiels :</p><ul><li>Le nombre indique ici une quantité, non un adjectif attribut, et n'exprime pas l'identité.</li><li>Ne pas confondre avec l'âge : Nous sommes cinq signifie « nous sommes cinq personnes » ; Nous avons cinq ans signifie « nous avons cinq ans ».</li><li>Ce n'est pas non plus une expression de l'heure : Il est trois heures signifie « il est trois heures » et diffère de la structure de quantité Ils sont trois.</li></ul><p>Attention : pour dire « il y a plusieurs personnes », on emploie aussi couramment il y a.</p>"
         }
       }
     },
@@ -5706,10 +5706,10 @@
           ],
           "answer": 1,
           "translation": "在 « Ils sont trois » 中，trois 的作用是什么？",
-          "explain": "être + 基数词表示主语所指的人或物的数量：Ils sont trois = 他们有三个人。年龄要说 ils ont trois ans；时间要说 il est trois heures。本概念只要求识别这一数量功能。",
+          "explain": "être + 基数词表示主语所指的人或物的数量：Ils sont trois = 他们有三个人。年龄要说 ils ont trois ans；时间要说 il est trois heures。本题只需判断 trois 在这里表示人数。",
           "locales": {
             "fr": {
-              "explain": "être + nombre cardinal indique le nombre de personnes ou de choses désignées par le sujet : Ils sont trois = ils sont trois personnes. Pour l'âge, on dit ils ont trois ans ; pour l'heure, il est trois heures. Ce point ne demande que la reconnaissance de cette valeur quantitative."
+              "explain": "être + nombre cardinal indique le nombre de personnes ou de choses désignées par le sujet : Ils sont trois = ils sont trois personnes. Pour l'âge, on dit ils ont trois ans ; pour l'heure, il est trois heures. Cette question demande seulement de comprendre que trois indique ici le nombre de personnes."
             }
           }
         }

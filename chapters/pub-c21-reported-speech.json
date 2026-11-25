@@ -137,11 +137,11 @@
     },
     {
       "id": "pub-c21-reported-speech-card-u3-3",
-      "title": "否定命令的转述：de ne pas + 不定式（识别）",
+      "title": "否定命令的转述：de ne pas + 不定式",
       "body": "<p>否定命令式（如 Ne pars pas !）转述为 de ne pas + 不定式：否定词 ne pas 整体放在不定式前，de 位于最前面。</p><ul><li>« Ne pars pas ! » → Il m'a dit de ne pas partir.（他让我别走。）</li><li>« Ne touche pas à ce bouton ! » → Elle nous a demandé de ne pas toucher à ce bouton.（她让我们别碰那个按钮。）</li><li>« Ne me téléphone pas ce soir. » → Il m'a demandé de ne pas lui téléphoner ce soir.（他让我今晚别给他打电话。）</li></ul><p>结构顺序固定：de + ne pas + 不定式。不能写成 de ne partir pas，也不能把 ne pas 拆到 de 前后。</p><p>识别时看两点：前面是 de，后面是 ne pas + 不定式。若看到 pour ne pas + 不定式，那是「为了不……」，表示否定目的，不是命令转述。肯定命令中 de 直接遇到元音开头的动词才省音，如 d'attendre；否定命令中 de 后面是 ne，不发生省音，仍写 de ne pas attendre。</p><p>注意：不要把 de ne pas + 不定式与 pour ne pas + 不定式混淆：前者是命令转述，后者是目的。</p>",
       "locales": {
         "fr": {
-          "title": "Rapporter un ordre négatif : de ne pas + infinitif (reconnaissance)",
+          "title": "Rapporter un ordre négatif : de ne pas + infinitif",
           "body": "<p>Un impératif négatif (comme Ne pars pas !) se rapporte avec de ne pas + infinitif : ne pas se place en bloc devant l'infinitif, et de reste en tête.</p><ul><li>« Ne pars pas ! » → Il m'a dit de ne pas partir.</li><li>« Ne touche pas à ce bouton ! » → Elle nous a demandé de ne pas toucher à ce bouton.</li><li>« Ne me téléphone pas ce soir. » → Il m'a demandé de ne pas lui téléphoner ce soir.</li></ul><p>L'ordre est fixe : de + ne pas + infinitif. On n'écrit ni de ne partir pas, ni ne pas séparé de part et d'autre de de.</p><p>Pour le reconnaître, regarder deux points : de devant, puis ne pas + infinitif. Si l'on voit pour ne pas + infinitif, il s'agit d'un but négatif (« pour ne pas... »), non d'un ordre rapporté. Dans un ordre affirmatif, de s'élide seulement devant un verbe commençant par une voyelle, comme d'attendre ; dans un ordre négatif, de est suivi de ne et ne s'élide pas : on écrit de ne pas attendre.</p><p>Remarque : ne pas confondre de ne pas + infinitif avec pour ne pas + infinitif : le premier rapporte un ordre, le second exprime un but.</p>"
         }
       }
@@ -2714,10 +2714,10 @@
           ],
           "answer": 0,
           "translation": "母亲对孩子们喊：「不要过马路！」",
-          "explain": "否定命令转述为 de ne pas + 不定式，ne pas 整体置于不定式前；这是识别题，不要求产出。",
+          "explain": "否定命令转述为 de ne pas + 不定式，ne pas 整体置于不定式前。",
           "locales": {
             "fr": {
-              "explain": "Un ordre négatif se rapporte avec de ne pas + infinitif, ne pas formant un bloc devant l'infinitif : de ne pas traverser. Les autres propositions séparent ne pas, placent mal de ou mettent le verbe à une forme conjuguée. Cette question ne demande que la reconnaissance de la structure correcte."
+              "explain": "Un ordre négatif se rapporte avec de ne pas + infinitif, ne pas formant un bloc devant l'infinitif : de ne pas traverser. Les autres propositions séparent ne pas, placent mal de ou mettent le verbe à une forme conjuguée."
             }
           }
         },

@@ -27,11 +27,11 @@
     },
     {
       "id": "pub-c20-complex-sentences-card-u1-3",
-      "title": "soit...soit 与 tantôt...tantôt（识别）",
+      "title": "soit...soit 与 tantôt...tantôt",
       "body": "<p>关联结构指成对使用的连词，两部分互相呼应，不能只保留一半。</p><p>soit...soit 表示二选一或两种可能，相当于「要么……要么……」：</p><ul><li>Soit tu viens avec nous, soit tu restes ici.（要么你和我们一起去，要么你留在这里。）</li><li>Il veut soit une voiture, soit une moto.（他要么想要汽车，要么想要摩托车。）</li></ul><p>tantôt...tantôt 表示两种情况交替出现，相当于「时而……时而……」：</p><ul><li>Tantôt il rit, tantôt il pleure.（他时而笑，时而哭。）</li><li>Tantôt il fait beau, tantôt il pleut.（天气时好时坏。）</li></ul><p>两者的区别在语义：soit...soit 是「在两者中选一个」，tantôt...tantôt 是「两种情况轮流出现」，不能混用。两组结构都必须成对出现。</p><p>注意：soit 在这里是连词，不是动词 être 的虚拟式形式；不要按动词变位去理解它。</p>",
       "locales": {
         "fr": {
-          "title": "soit...soit et tantôt...tantôt (reconnaissance)",
+          "title": "soit...soit et tantôt...tantôt",
           "body": "<p>Une corrélation est une structure formée de deux conjonctions qui se répondent ; on ne peut pas n'en garder qu'une moitié.</p><p>soit...soit exprime un choix exclusif ou deux possibilités, l'équivalent d'une alternative « l'un ou l'autre » :</p><ul><li>Soit tu viens avec nous, soit tu restes ici.</li><li>Il veut soit une voiture, soit une moto.</li></ul><p>tantôt...tantôt exprime l'alternance de deux situations, l'équivalent d'une alternance « tantôt... tantôt... » :</p><ul><li>Tantôt il rit, tantôt il pleure.</li><li>Tantôt il fait beau, tantôt il pleut.</li></ul><p>La différence est sémantique : soit...soit choisit l'une de deux possibilités, tantôt...tantôt les fait alterner ; on ne les confond pas. Les deux structures doivent apparaître par paires.</p><p>Remarque : soit est ici une conjonction, non une forme du subjonctif du verbe être ; ne pas l'interpréter comme une forme conjuguée.</p>"
         }
       }
@@ -60,11 +60,11 @@
     },
     {
       "id": "pub-c20-complex-sentences-card-u2-2",
-      "title": "主句为现在或将来：从句按时态先后各选各的（识别）",
+      "title": "主句为现在或将来：从句按时态先后各选各的",
       "body": "<p>主句用现在时或将来时，从句不需要整体「后移」，而是按动作相对主句是先完成、同时还是后来，各选各的时态。</p><ul><li>同时：用现在时。Quand il pleut, je reste à la maison.（下雨时，我待在家里。）</li><li>先完成：用复合过去时（passé composé，由助动词加过去分词构成的过去时态）。Quand il a fini son travail, il sort.（他做完工作就出去。）</li><li>将来先完成：用先将来时（futur antérieur，表示将来某一参照点之前已完成的时态）。Quand il aura fini son travail, il sortira.（他做完工作后会出去。）</li></ul><p>这里没有「时态后移」：参照点在现在或将来，动作该用什么时态就用什么时态。</p><p>对比：主句改成过去时后，同时关系通常改用未完成过去时，先完成关系改用愈过去时，见本单元第 3、4 张。</p><p>注意：主句是将来时，不等于从句也要用简单将来时；从句动作若先完成，要用先将来时 aura fini，而不是 finira。</p>",
       "locales": {
         "fr": {
-          "title": "Principale au présent ou au futur : chaque proposition choisit son temps selon l'ordre des actions (reconnaissance)",
+          "title": "Principale au présent ou au futur : chaque proposition choisit son temps selon l'ordre des actions",
           "body": "<p>Quand la principale est au présent ou au futur, la subordonnée ne « recule » pas en bloc : elle choisit son temps selon que l'action est achevée avant, simultanée ou postérieure à la principale.</p><ul><li>Simultanéité : présent. Quand il pleut, je reste à la maison.</li><li>Action achevée avant : passé composé (auxiliaire + participe passé). Quand il a fini son travail, il sort.</li><li>Action future achevée avant un repère : futur antérieur (auxiliaire au futur simple + participe passé). Quand il aura fini son travail, il sortira.</li></ul><p>Il n'y a pas ici de « recul » mécanique du temps : le repère est au présent ou au futur, et chaque action reçoit le temps qui convient.</p><p>Comparaison : si la principale passe au passé, la simultanéité se met généralement à l'imparfait et l'antériorité au plus-que-parfait (voir les cartes 3 et 4 de cette unité).</p><p>Remarque : une principale au futur n'oblige pas la subordonnée à se mettre au futur simple ; si l'action de la subordonnée est déjà achevée avant le repère, on emploie le futur antérieur aura fini, et non finira.</p>"
         }
       }
@@ -203,11 +203,11 @@
     },
     {
       "id": "pub-c20-complex-sentences-card-u3-8",
-      "title": "c'est pourquoi：书面色彩的结果表达（识别）",
+      "title": "c'est pourquoi：书面色彩的结果表达",
       "body": "<p>c'est pourquoi 也引出前句造成的结果，意思接近「这就是为什么……」，语体比 donc 更书面。它后面接一个完整分句。</p><ul><li>Le musée était fermé, c'est pourquoi nous sommes revenus le lendemain.（博物馆关门了，所以我们第二天又来了。）</li><li>Elle connaît bien la région, c'est pourquoi elle nous accompagne.（她很熟悉这一带，所以陪我们去。）</li><li>Il n'avait pas réservé, c'est pourquoi il n'a pas trouvé de place.（他没有预订，所以没找到位子。）</li></ul><p>与 donc 的区别主要在结构和语体：donc 是连词，可放在分句内部；c'est pourquoi 是固定表达，通常放在两个分句之间或句首，后面接完整分句，不能接名词短语。</p><ul><li>Il pleut, donc nous restons.（自然）</li><li>Il pleut, c'est pourquoi nous restons.（更书面）</li></ul><p>注意：c'est pourquoi 中的 c' 指代前文整件事，不是某个具体名词；学习阶段先能识别它的「结果」作用即可，写作时优先用 donc。</p>",
       "locales": {
         "fr": {
-          "title": "c'est pourquoi : une conséquence de registre écrit (reconnaissance)",
+          "title": "c'est pourquoi : une conséquence de registre écrit",
           "body": "<p>c'est pourquoi introduit lui aussi la conséquence de la phrase précédente, avec le sens de « c'est pour cette raison que » ; son registre est plus écrit que celui de donc. Il est suivi d'une proposition complète.</p><ul><li>Le musée était fermé, c'est pourquoi nous sommes revenus le lendemain.</li><li>Elle connaît bien la région, c'est pourquoi elle nous accompagne.</li><li>Il n'avait pas réservé, c'est pourquoi il n'a pas trouvé de place.</li></ul><p>La différence avec donc porte surtout sur la structure et le registre : donc est une conjonction qui peut s'insérer dans la proposition ; c'est pourquoi est une expression figée qui se place généralement entre deux propositions ou en tête de phrase et qui est suivie d'une proposition complète, jamais d'un groupe nominal.</p><ul><li>Il pleut, donc nous restons. (naturel)</li><li>Il pleut, c'est pourquoi nous restons. (plus écrit)</li></ul><p>Remarque : dans c'est pourquoi, c' reprend l'ensemble de ce qui précède, non un nom précis. Au stade de l'apprentissage, il suffit de reconnaître sa valeur de conséquence ; à l'écrit, on préférera donc.</p>"
         }
       }

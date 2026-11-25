@@ -203,11 +203,11 @@
     },
     {
       "id": "pub-c19-subjunctive-card-u4-4",
-      "title": "第三人称命令：qu'il vienne（识别）",
+      "title": "第三人称命令：qu'il vienne",
       "body": "<p>法语的命令式（impératif）只有 tu、nous、vous 三个人称，没有 il/elle/ils/elles 的形式。要对第三人称下命令或表达愿望，用 que + 虚拟式现在时：</p><ul><li>Qu'il entre !（让他进来！）</li><li>Qu'elle parte tout de suite !（让她马上走！）</li><li>Qu'ils soient prudents !（让他们小心！）</li><li>Qu'il ne fasse pas de bruit !（让他别出声！）</li><li>Qu'on se dépêche !（让大家快点！）</li></ul><p>这里的 que 引导的是命令或祝愿，不是普通的陈述。它不能省：*Il entre ! 作为命令不成立，只会被理解为陈述句「他进来了」。</p><p>对比三个人称：</p><ul><li>Entre !（你进来！）——tu 的命令式。</li><li>Entrez !（您／你们进来！）——vous 的命令式。</li><li>Qu'il entre !（让他进来！）——第三人称用 que + 虚拟式。</li></ul><p>注意：第三人称命令用虚拟式现在时，不要借用直陈式第三人称；句首的 que 和虚拟式一起才表示命令，去掉 que 或换成直陈式都会变成陈述。</p>",
       "locales": {
         "fr": {
-          "title": "Ordre à la troisième personne : qu'il vienne (reconnaissance)",
+          "title": "Ordre à la troisième personne : qu'il vienne",
           "body": "<p>L'impératif français n'a que trois personnes : tu, nous, vous ; il n'a pas de forme pour il/elle/ils/elles. Pour donner un ordre à la troisième personne ou exprimer un souhait, on emploie que + subjonctif présent :</p><ul><li>Qu'il entre !</li><li>Qu'elle parte tout de suite !</li><li>Qu'ils soient prudents !</li><li>Qu'il ne fasse pas de bruit !</li><li>Qu'on se dépêche !</li></ul><p>Ici, que introduit un ordre ou un souhait, non un simple énoncé. Il ne peut pas être omis : *Il entre ! ne fonctionne pas comme un ordre et serait compris comme une phrase déclarative (« il entre »).</p><p>Comparer les trois personnes :</p><ul><li>Entre ! — impératif de tu.</li><li>Entrez ! — impératif de vous.</li><li>Qu'il entre ! — troisième personne avec que + subjonctif.</li></ul><p>Attention : l'ordre à la troisième personne emploie le subjonctif présent ; n'empruntez pas la troisième personne de l'indicatif. C'est l'ensemble que + subjonctif qui exprime l'ordre : sans que, ou avec l'indicatif, la phrase devient un énoncé.</p>"
         }
       }

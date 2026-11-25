@@ -225,11 +225,11 @@
     },
     {
       "id": "pub-c03-adjectives-card-u8-2",
-      "title": "-al 的词条例外：-als（仅识别）",
+      "title": "-al 的词条例外：-als",
       "body": "<p>少数以 -al 结尾的形容词，阳性复数保留 -als，不变成 -aux。这是词条性例外，只能按词记忆。</p><p>常见形容词例外：banal → banals；fatal → fatals；final → finals；glacial → glacials；natal → natals；naval → navals；bancal → bancals。</p><p>例：des examens finals；des propos banals；des combats navals。</p><p>注意：名词也有自己的 -al 例外（如 festival → festivals，carnaval → carnavals，récital → récitals），名词例外不能代替形容词规则。</p>",
       "locales": {
         "fr": {
-          "title": "Exceptions lexicales de -al : -als (reconnaissance seulement)",
+          "title": "Exceptions lexicales de -al : -als",
           "body": "<p>Quelques adjectifs en -al gardent -als au masculin pluriel, sans passer à -aux. Ce sont des exceptions lexicales à mémoriser mot par mot.</p><p>Exceptions fréquentes : banal → banals ; fatal → fatals ; final → finals ; glacial → glacials ; natal → natals ; naval → navals ; bancal → bancals.</p><p>Ex. : des examens finals ; des propos banals ; des combats navals.</p><p>Attention : les noms ont aussi leurs exceptions en -al (festival → festivals, carnaval → carnavals, récital → récitals) ; les exceptions des noms ne remplacent pas la règle des adjectifs.</p>"
         }
       }
@@ -314,11 +314,11 @@
     {
       "id": "pub-c03-adjectives-card-u12-1",
       "title": "位置改变意义：先记四组典型对比",
-      "body": "<p>有些形容词放在名词前或名词后，词义会分化。下面四组要按整组识别：</p><p>grand：</p><ul><li>un grand homme = 伟人、重要人物</li><li>un homme grand = 身材高大的男人</li></ul><p>ancien：</p><ul><li>un ancien professeur = 前任教师</li><li>un professeur ancien = 年老的教师（较少见）</li></ul><p>brave：</p><ul><li>un brave homme = 善良、正直的人</li><li>un homme brave = 勇敢的人</li></ul><p>pauvre：</p><ul><li>un pauvre homme = 可怜的人</li><li>un homme pauvre = 经济上贫困的人</li></ul><p>注意：这些是词条化和语境化的差异，不是一条可以套到所有形容词上的机械规则。位置只是线索，固定搭配和上下文才决定词义。</p>",
+      "body": "<p>有些形容词放在名词前或名词后，词义会分化。下面四组要结合位置，逐组理解例子：</p><p>grand：</p><ul><li>un grand homme = 伟人、重要人物</li><li>un homme grand = 身材高大的男人</li></ul><p>ancien：</p><ul><li>un ancien professeur = 前任教师</li><li>un professeur ancien = 年老的教师（较少见）</li></ul><p>brave：</p><ul><li>un brave homme = 善良、正直的人</li><li>un homme brave = 勇敢的人</li></ul><p>pauvre：</p><ul><li>un pauvre homme = 可怜的人</li><li>un homme pauvre = 经济上贫困的人</li></ul><p>注意：这些是词条化和语境化的差异，不是一条可以套到所有形容词上的机械规则。位置只是线索，固定搭配和上下文才决定词义。</p>",
       "locales": {
         "fr": {
           "title": "La place change le sens : quatre contrastes typiques",
-          "body": "<p>Certains adjectifs changent de sens selon qu'ils sont avant ou après le nom. Les quatre séries suivantes s'apprennent comme des blocs :</p><p>grand :</p><ul><li>un grand homme = un homme important, remarquable</li><li>un homme grand = un homme de grande taille</li></ul><p>ancien :</p><ul><li>un ancien professeur = un professeur qui ne l'est plus</li><li>un professeur ancien = un professeur âgé (plus rare)</li></ul><p>brave :</p><ul><li>un brave homme = un homme bon, honnête</li><li>un homme brave = un homme courageux</li></ul><p>pauvre :</p><ul><li>un pauvre homme = un homme digne de pitié</li><li>un homme pauvre = un homme économiquement pauvre</li></ul><p>Attention : ces différences sont lexicales et contextuelles ; ce n'est pas une règle mécanique applicable à tous les adjectifs. La place n'est qu'un indice : la collocation et le contexte décident du sens.</p>"
+          "body": "<p>Certains adjectifs changent de sens selon qu'ils sont avant ou après le nom. Observez la place et comprenez chaque série d'exemples :</p><p>grand :</p><ul><li>un grand homme = un homme important, remarquable</li><li>un homme grand = un homme de grande taille</li></ul><p>ancien :</p><ul><li>un ancien professeur = un professeur qui ne l'est plus</li><li>un professeur ancien = un professeur âgé (plus rare)</li></ul><p>brave :</p><ul><li>un brave homme = un homme bon, honnête</li><li>un homme brave = un homme courageux</li></ul><p>pauvre :</p><ul><li>un pauvre homme = un homme digne de pitié</li><li>un homme pauvre = un homme économiquement pauvre</li></ul><p>Attention : ces différences sont lexicales et contextuelles ; ce n'est pas une règle mécanique applicable à tous les adjectifs. La place n'est qu'un indice : la collocation et le contexte décident du sens.</p>"
         }
       }
     },
@@ -2479,7 +2479,7 @@
     },
     {
       "id": "pub-c03-adjectives-l12",
-      "title": "位置改变意义：识别与语境",
+      "title": "位置改变意义：搭配与语境",
       "kind": "lesson",
       "source": "原创编写，待人工审校",
       "questions": [
@@ -2581,7 +2581,7 @@
       ],
       "locales": {
         "fr": {
-          "title": "La place change le sens : reconnaissance et contexte"
+          "title": "La place change le sens : collocation et contexte"
         }
       }
     }

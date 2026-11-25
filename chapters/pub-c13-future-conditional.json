@@ -225,11 +225,11 @@
     },
     {
       "id": "pub-c13-future-conditional-card-u5-3",
-      "title": "条件式过去时的先将来用法（识别）",
+      "title": "条件式过去时的先将来用法",
       "body": "<p>条件式过去时还可以表示「在过去参照点之前已经完成的将来动作」，常称为先将来。判断关键是：句中必须有一个过去的参照点，动作从那个参照点看是「将要完成」，并且先于参照点之后的另一个时刻。</p><ul><li>Il m'a dit qu'il aurait terminé avant mon retour.（他告诉我，他会在我的回来之前完成。）——参照点是 m'a dit；aurait terminé 从过去视角看，先于 mon retour 完成</li><li>Elle a promis qu'elle aurait fini à midi.（她答应中午前会完成。）</li><li>Nous espérions qu'ils auraient envoyé le dossier avant lundi.（我们当时希望他们会在周一前寄出材料。）</li></ul><p>对比：</p><ul><li>Il a dit qu'il partirait le lendemain.（他说他第二天会走。）——过去将来，动作在参照点之后</li><li>Il a dit qu'il serait déjà parti avant midi.（他说他中午前就已经走了。）——先将来，动作在参照点之前完成</li></ul><p>要点：</p><ul><li>必须有明确的过去参照点；没有参照点就不能判定为「过去的先将来」。</li><li>时间先后由参照点决定，不要只看条件式过去时的形式。</li></ul><p>注意：要与纯粹表示反事实的 si + 愈过去时 + 条件式过去时区分。</p>",
       "locales": {
         "fr": {
-          "title": "Conditionnel passé en futur antérieur du passé (reconnaissance)",
+          "title": "Conditionnel passé en futur antérieur du passé",
           "body": "<p>Le conditionnel passé peut aussi exprimer une action future déjà accomplie avant un repère passé : on parle parfois de « futur antérieur du passé ». Le critère est la présence d'un repère passé : vue depuis ce repère, l'action sera achevée avant un autre moment situé après lui.</p><ul><li>Il m'a dit qu'il aurait terminé avant mon retour. — repère : m'a dit ; aurait terminé est vu depuis le passé et s'achève avant mon retour</li><li>Elle a promis qu'elle aurait fini à midi.</li><li>Nous espérions qu'ils auraient envoyé le dossier avant lundi.</li></ul><p>Comparaison :</p><ul><li>Il a dit qu'il partirait le lendemain. — futur dans le passé, action après le repère</li><li>Il a dit qu'il serait déjà parti avant midi. — futur antérieur du passé, action achevée avant le repère</li></ul><p>Points essentiels :</p><ul><li>Un repère passé explicite est nécessaire ; sans repère, on ne peut pas parler de futur antérieur du passé.</li><li>L'ordre chronologique dépend du repère : ne le déduisez pas de la seule forme du conditionnel passé.</li></ul><p>Attention : à distinguer de l'hypothèse irréelle avec si + plus-que-parfait + conditionnel passé.</p>"
         }
       }
@@ -269,11 +269,11 @@
     },
     {
       "id": "pub-c13-future-conditional-card-u6-4",
-      "title": "si + 未完成过去时的语境识别（识别）",
+      "title": "si + 未完成过去时：三类语境与判断依据",
       "body": "<p>si + 未完成过去时不一定都表示「与现在事实相反」。它常用于三类语境：对现在或未来的低可能性假设、委婉请求或建议，以及说话人明知不太可能实现的设想。理解时要看主句和上下文，不能机械地一律解释为反事实。</p><ul><li>Si tu pouvais fermer la porte, ce serait gentil.（如果你能把门关上，那就太好了。）——委婉请求，不是反事实</li><li>Si j'avais un million d'euros, j'achèterais une île.（如果我有一百万欧元，我就买一座岛。）——低可能性设想，也可能只是想象</li><li>Si nous partions plus tôt, nous éviterions les embouteillages.（如果我们早点出发，就能避开堵车。）——对未来的低可能性设想</li><li>Si seulement j'avais plus de temps !（要是我有更多时间就好了！）——独立 si 从句，表示愿望或遗憾，没有主句配对</li></ul><p>要点：</p><ul><li>有主句时，主句通常用条件式现在时；这是形式配对，不自动等于「与事实相反」。</li><li>独立或省略主句的 si 从句不适用主句配对规则，要按愿望、遗憾、委婉请求等语境理解。</li><li>判断现实性要看上下文，不能只看 si + 未完成过去时这一形式。</li></ul>",
       "locales": {
         "fr": {
-          "title": "Reconnaître les contextes de si + imparfait",
+          "title": "si + imparfait : trois types de contextes et indices d'interprétation",
           "body": "<p>si + imparfait n'exprime pas nécessairement « contraire aux faits présents ». On le rencontre dans trois types de contextes : hypothèse peu probable sur le présent ou l'avenir, demande ou conseil atténué, projection que le locuteur sait peu réalisable. Il faut lire la principale et le contexte, sans réduire mécaniquement la forme au contrefactuel.</p><ul><li>Si tu pouvais fermer la porte, ce serait gentil. — demande atténuée, non contrefactuelle</li><li>Si j'avais un million d'euros, j'achèterais une île. — projection peu probable, peut aussi n'être qu'une imagination</li><li>Si nous partions plus tôt, nous éviterions les embouteillages. — projection peu probable sur l'avenir</li><li>Si seulement j'avais plus de temps ! — proposition en si indépendante, souhait ou regret, sans principale correspondante</li></ul><p>Points essentiels :</p><ul><li>Avec une principale, celle-ci se met généralement au conditionnel présent ; cette correspondance formelle ne signifie pas automatiquement « contraire aux faits ».</li><li>Une proposition en si indépendante, ou une subordonnée sans principale, échappe à la règle de correspondance : elle s'interprète comme un souhait, un regret, une demande atténuée, etc.</li><li>Le degré de réalité se lit dans le contexte, non dans la seule forme si + imparfait.</li></ul>"
         }
       }
@@ -2849,7 +2849,7 @@
     },
     {
       "id": "pub-c13-future-conditional-l5",
-      "title": "条件式过去时：构成、配合与先将来（识别）",
+      "title": "条件式过去时：构成、配合与先将来",
       "kind": "lesson",
       "source": "原创编写，待人工审校",
       "questions": [
@@ -3005,7 +3005,7 @@
       ],
       "locales": {
         "fr": {
-          "title": "Conditionnel passé : formation, accord et futur antérieur du passé (reconnaissance)"
+          "title": "Conditionnel passé : formation, accord et futur antérieur du passé"
         }
       }
     },
@@ -4186,10 +4186,10 @@
           ],
           "answer": 3,
           "translation": "他向我保证，一完成工作就给我打电话。这里 aurait terminé 表示什么？",
-          "explain": "aurait terminé 是条件式过去时，在这里表示先将来：在以过去为参照的将来时间中，完成“结束工作”这一动作先于“打电话”。它依赖主句 a assuré 和 il m'appellerait 构成的过去参照点，不是对现在的假设，也不是礼貌请求。这个用法只要求识别，不要求产出。",
+          "explain": "aurait terminé 是条件式过去时，在这里表示先将来：在以过去为参照的将来时间中，完成“结束工作”这一动作先于“打电话”。它依赖主句 a assuré 和 il m'appellerait 构成的过去参照点，不是对现在的假设，也不是礼貌请求。",
           "locales": {
             "fr": {
-              "explain": "aurait terminé est un conditionnel passé employé comme futur antérieur du passé : dans l'avenir vu du repère passé, l'action « terminer » sera achevée avant l'appel. Il dépend du repère passé formé par a assuré et il m'appellerait ; ce n'est ni une hypothèse sur le présent ni une demande polie. Cette question ne demande que de reconnaître l'emploi."
+              "explain": "aurait terminé est un conditionnel passé employé comme futur antérieur du passé : dans l'avenir vu du repère passé, l'action « terminer » sera achevée avant l'appel. Il dépend du repère passé formé par a assuré et il m'appellerait ; ce n'est ni une hypothèse sur le présent ni une demande polie."
             }
           }
         },
